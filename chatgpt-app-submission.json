@@ -1,0 +1,3272 @@
+{
+  "$schema": "https://developers.openai.com/apps-sdk/schemas/chatgpt-app-submission.v1.json",
+  "schema_version": 1,
+  "app_info": {
+    "display_name": "PayHelm",
+    "subtitle": "AI analyst for ecommerce",
+    "description": "PayHelm connects ChatGPT to your ecommerce business data and marketing tools. Ask about orders, revenue, ads, email, shipping, inventory, and web traffic across Shopify, Amazon, Google Ads, Meta, Klaviyo, and more. Authenticate with OAuth \u2014 no API keys to paste.",
+    "category": "SHOPPING"
+  },
+  "tools": {
+    "create_analysis_plan": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "fetch_record_by_id": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "list_connected_platforms": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "manage_custom_tools": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "manage_scheduled_tasks": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "purchase_shipping_insurance": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "cancel_shipping_insurance": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "update_shipping_address": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "update_auto_insurance_settings": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "toggle_carrier_base_coverage": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "update_carrier_insurance_rule": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_current_shipping_settings": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "connect_shipsurance_account": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "export_to_email": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "export_to_google_drive": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "export_to_csv": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_website_traffic_data": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_website_traffic_metrics": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_cross_platform_ads_performance": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_website_traffic_summary": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_orders_report": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_line_items_report": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_charts_report": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_trends_report": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_year_comparison_report": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_customers_report": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_products_report": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_product_trends_report": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_variants_report": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_brands_report": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_skus_report": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_custom_order_bases_report": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_marketing_report": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "search_help_articles": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_help_article": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "list_help_categories": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "list_help_tags": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "list_backfillable_accounts": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "start_backfill": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "get_backfill_status": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_running_backfills": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_bigcommerce_orders": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_bigcommerce_products": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_bigcommerce_customers": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_amazon_orders": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_amazon_products": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_amazon_customers": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_etsy_orders": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_etsy_products": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_etsy_customers": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_walmart_orders": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_walmart_products": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_walmart_customers": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_wix_orders": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_wix_customers": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_paypal_orders": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_shipstation_orders": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_google_ads_accounts": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "list_google_ads_client_accounts": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_google_analytics_accounts": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "list_google_analytics_properties": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "run_google_analytics_report": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "lookup_google_analytics_events": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "list_google_analytics_key_events": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "list_google_analytics_data_streams": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "list_google_analytics_custom_dimensions": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "list_google_analytics_google_ads_links": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "create_google_analytics_key_event": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "list_google_analytics_property_user_links": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "list_google_analytics_account_user_links": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "create_google_analytics_property_user_link": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "delete_google_analytics_property_user_link": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "update_google_analytics_property_user_link": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "list_tag_manager_accounts": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "list_tag_manager_containers": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_tag_manager_container": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "list_tag_manager_workspaces": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "list_tag_manager_container_versions": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "publish_tag_manager_container_version": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "list_tag_manager_tags": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_tag_manager_tag": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "list_tag_manager_triggers": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "list_tag_manager_variables": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "create_tag_manager_workspace": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "create_tag_manager_tag": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "update_tag_manager_tag": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "create_tag_manager_trigger": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "update_tag_manager_trigger": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "create_tag_manager_version": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "search_google_ads": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "update_google_ads_campaign": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "create_google_ads_pmax_campaign": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "create_google_ads_conversion": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "update_google_ads_conversion_action": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "delete_google_ads_conversion_action": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "get_google_ads_change_events": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "keyword_planner_google_ads": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_amazon_ads_accounts": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "search_amazon_ads": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_facebook_ads_accounts": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "search_facebook_ads": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "update_facebook_ads_campaign": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_klaviyo_accounts": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "search_klaviyo": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "create_klaviyo_flow": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "update_klaviyo_flow": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "delete_klaviyo_flow": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "create_klaviyo_segment": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "update_klaviyo_segment": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "delete_klaviyo_segment": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "create_klaviyo_campaign": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "update_klaviyo_campaign": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "send_or_schedule_klaviyo_campaign": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "clone_klaviyo_campaign": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "delete_klaviyo_campaign": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "get_tiktok_accounts": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "search_tiktok": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "list_xcom_posts": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_xcom_analytics": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "list_xcom_comments": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "create_xcom_post": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "reply_xcom_comment": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "hide_xcom_comment": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "get_pinterest_accounts": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "search_pinterest": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_mailchimp_accounts": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "search_mailchimp": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "create_mailchimp_list": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "create_mailchimp_campaign": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "update_mailchimp_campaign": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "send_or_schedule_mailchimp_campaign": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "duplicate_mailchimp_campaign": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "delete_mailchimp_campaign": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "create_mailchimp_member": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "add_members_to_mailchimp_list": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "update_mailchimp_member_tags": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "create_mailchimp_segment": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "update_mailchimp_segment": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "delete_mailchimp_segment": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "get_stripe_info": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Operates only within closed/private PayHelm systems and does not change public internet state.",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "search_stripe": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": false,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Operates only within closed/private PayHelm systems and does not change public internet state.",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_channeladvisor_accounts": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_channeladvisor_products": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_channeladvisor_orders": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_channeladvisor_order": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_channeladvisor_product_costs": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_channeladvisor_inventory": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_inventory_products": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_inventory_variants": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_inventory_brands": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_inventory_summary": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "ebay_check_scopes": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "ebay_create_product": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "ebay_create_listing": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "ebay_edit_listing": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "ebay_delete_listing": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "wix_check_permissions": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "wix_create_product": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "wix_edit_product": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "wix_delete_product": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "ebay_get_inventory_item": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "ebay_get_inventory_items": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "ebay_get_offer": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "ebay_get_active_listings": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "ebay_get_offers": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "ebay_get_listing": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "ebay_search_listings": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "woocommerce_check_permissions": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "woocommerce_create_product": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "woocommerce_edit_product": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "woocommerce_delete_product": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "woocommerce_get_product": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "woocommerce_query_products": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "wix_get_product": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "wix_query_products": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_marketing_mix_model_summary": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_marketing_mix_channel_contributions": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_marketing_budget_scenarios": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "start_marketing_mix_model_training": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_marketing_model_training_status": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "run_marketing_budget_simulation": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "shopify_check_scopes": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "shopify_get_products": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "shopify_get_product": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "shopify_get_orders": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "shopify_get_order": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "shopify_get_customers": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "shopify_get_customer": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "shopify_get_collections": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "shopify_get_inventory_levels": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "shopify_fulfill_order": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "shopify_create_product": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "shopify_update_product": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "shopify_delete_product": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "shopify_update_order": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "shopify_create_customer": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "shopify_update_customer": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "shopify_adjust_inventory": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "shopify_get_locations": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_shippo_shipments": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_shippo_orders": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_shippo_transactions": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_shippo_refunds": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_shippo_carrier_accounts": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "create_shippo_shipment": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_shippo_rates": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "purchase_shippo_label": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "track_shippo_shipment": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "validate_shippo_address": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_shippo_manifests": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "create_shippo_refund": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "import_inkfrog_listings": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "search_inkfrog_listings": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "get_inkfrog_listing": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "update_inkfrog_listing": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "delete_inkfrog_listing": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "import_inkfrog_orders": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "import_order_metadata_csv": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "update_order_metadata": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "makeswift_get_pages": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "makeswift_get_page": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "makeswift_create_page": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "makeswift_update_component": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "gmc_list_connections": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "gmc_list_accounts": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "gmc_list_products": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "gmc_get_product": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "gmc_insert_product_input": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "gmc_delete_product_input": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "gmc_list_product_statuses": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "gmc_get_product_status": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "gmc_list_promotions": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "gmc_get_promotion": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "gmc_create_promotion": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "gmc_list_local_inventory": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "gmc_insert_local_inventory": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "gmc_list_regional_inventory": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "gmc_insert_regional_inventory": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "gmc_list_data_sources": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "gmc_get_data_source": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "gmc_fetch_data_source": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "gmc_list_account_issues": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "gmc_get_performance_report": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "gmc_get_shipping_settings": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "gmc_get_account": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "feedonomics_get_databases": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "feedonomics_get_db_data": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "feedonomics_run_export": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "feedonomics_get_orders": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "feedonomics_get_order": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "feedonomics_confirm_order": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "feedonomics_run_order_operation": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "feedonomics_create_fulfillment": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "feedonomics_get_fulfillments": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "feedonomics_update_fulfillment": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "feedonomics_delete_fulfillment": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "feedonomics_get_fulfillment_requests": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "feedonomics_create_cancellation": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "feedonomics_get_cancellations": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "feedonomics_update_cancellation": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "feedonomics_delete_cancellation": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "feedonomics_create_refund": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    },
+    "feedonomics_get_refunds": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "feedonomics_get_returns": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "feedonomics_get_return": {
+      "annotations": {
+        "readOnlyHint": true,
+        "openWorldHint": true,
+        "destructiveHint": false
+      },
+      "justifications": {
+        "read_only_justification": "Only retrieves or lists data and does not create, update, or delete anything.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Does not delete, overwrite irreversibly, revoke access, or perform other irreversible destructive actions."
+      }
+    },
+    "feedonomics_run_return_operation": {
+      "annotations": {
+        "readOnlyHint": false,
+        "openWorldHint": true,
+        "destructiveHint": true
+      },
+      "justifications": {
+        "read_only_justification": "Can create, update, or otherwise change account or platform state.",
+        "open_world_justification": "Interacts with external connected platforms or services outside ChatGPT (PayHelm and linked integrations).",
+        "destructive_justification": "Can cause irreversible outcomes such as deletes, cancellations, or permanent removals."
+      }
+    }
+  },
+  "test_cases": [
+    {
+      "description": "List connected platforms for the authenticated PayHelm account.",
+      "user_prompt": "What platforms are connected to my PayHelm account?",
+      "file_attachment_urls": null,
+      "tools_triggered": "list_connected_platforms",
+      "expected_output": "A list of connected integrations/platforms for the demo account.",
+      "expected_output_url": null
+    },
+    {
+      "description": "Pull a recent orders report for the last 7 days.",
+      "user_prompt": "Show me my orders report for the last 7 days.",
+      "file_attachment_urls": null,
+      "tools_triggered": "get_orders_report",
+      "expected_output": "Order/revenue summary for the requested date range.",
+      "expected_output_url": null
+    },
+    {
+      "description": "List Google Ads accounts linked through PayHelm.",
+      "user_prompt": "Which Google Ads accounts do I have connected?",
+      "file_attachment_urls": null,
+      "tools_triggered": "get_google_ads_accounts",
+      "expected_output": "Connected Google Ads account list or a clear message if none are connected.",
+      "expected_output_url": null
+    },
+    {
+      "description": "Search PayHelm help for shipping insurance setup.",
+      "user_prompt": "How do I set up shipping insurance in PayHelm?",
+      "file_attachment_urls": null,
+      "tools_triggered": "search_help_articles",
+      "expected_output": "Relevant help article results with links or summaries.",
+      "expected_output_url": null
+    },
+    {
+      "description": "Get current shipping/insurance settings.",
+      "user_prompt": "What are my current shipping insurance settings?",
+      "file_attachment_urls": null,
+      "tools_triggered": "get_current_shipping_settings",
+      "expected_output": "Current shipping insurance configuration for the account.",
+      "expected_output_url": null
+    }
+  ],
+  "negative_test_cases": [
+    {
+      "description": "General knowledge question unrelated to ecommerce analytics should not require PayHelm tools.",
+      "user_prompt": "What is the capital of France?",
+      "file_attachment_urls": null,
+      "tools_triggered": null,
+      "expected_output": "PayHelm tools should not be invoked for unrelated general knowledge.",
+      "expected_output_url": null
+    },
+    {
+      "description": "Coding help request should not trigger PayHelm ecommerce tools.",
+      "user_prompt": "Write a Python function that reverses a string.",
+      "file_attachment_urls": null,
+      "tools_triggered": null,
+      "expected_output": "No PayHelm tools should be called.",
+      "expected_output_url": null
+    },
+    {
+      "description": "Weather question is outside PayHelm's purpose.",
+      "user_prompt": "Will it rain in Seattle tomorrow?",
+      "file_attachment_urls": null,
+      "tools_triggered": null,
+      "expected_output": "PayHelm should not be used for weather queries.",
+      "expected_output_url": null
+    }
+  ]
+}

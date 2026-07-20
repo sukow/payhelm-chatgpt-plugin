@@ -1,0 +1,20 @@
+{
+  "name": "payhelm",
+  "interface": {
+    "displayName": "PayHelm"
+  },
+  "plugins": [
+    {
+      "name": "payhelm",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Shopping"
+    }
+  ]
+}

@@ -10,6 +10,8 @@ to PayHelm.
 
 ```
 payhelm-chatgpt-plugin/
+├── .agents/plugins/
+│   └── marketplace.json         # required for ChatGPT "Import from GitHub"
 ├── .codex-plugin/
 │   └── plugin.json              # Codex / ChatGPT plugin manifest (required)
 ├── .mcp.json                    # remote MCP connector (streamable HTTP)
@@ -25,6 +27,14 @@ payhelm-chatgpt-plugin/
 
 This repo is a **thin wrapper** for ChatGPT / Codex plugin surfaces. The MCP
 server and business logic run at `https://mcp.payhelm.com`.
+
+**Why `.agents/plugins/marketplace.json`?** ChatGPT's **Import from GitHub**
+does not look for `.codex-plugin/plugin.json` alone. It resolves a marketplace
+catalog at `.agents/plugins/marketplace.json`, with Claude-compatible fallbacks
+(`.claude-plugin/marketplace.json`, `.claude-plugin/plugin.json`) — OpenAI
+documents the Claude paths as "legacy-compatible." Without the marketplace
+file, import fails with that Claude-looking error even though this is a Codex
+plugin.
 
 ## Publish / install options
 

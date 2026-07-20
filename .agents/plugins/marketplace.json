@@ -8,7 +8,7 @@
       "name": "payhelm",
       "source": {
         "source": "local",
-        "path": "./"
+        "path": "./plugins/payhelm"
       },
       "policy": {
         "installation": "AVAILABLE",

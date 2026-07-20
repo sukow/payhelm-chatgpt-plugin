@@ -12,16 +12,13 @@ to PayHelm.
 payhelm-chatgpt-plugin/
 ├── .agents/plugins/
 │   └── marketplace.json         # required for ChatGPT "Import from GitHub"
-├── .codex-plugin/
-│   └── plugin.json              # Codex / ChatGPT plugin manifest (required)
-├── .mcp.json                    # remote MCP connector (streamable HTTP)
-├── skills/
-│   └── getting-started/
-│       └── SKILL.md             # setup / onboarding skill
+├── plugins/payhelm/
+│   ├── .codex-plugin/plugin.json
+│   ├── .mcp.json
+│   └── skills/getting-started/SKILL.md
 ├── chatgpt-app-submission.json  # Apps portal import (justifications + tests)
-├── SUBMISSION.md                # checklist for directory / Apps review
-├── scripts/
-│   └── package-plugin.sh        # optional zip for Upload plugin
+├── SUBMISSION.md
+├── scripts/package-plugin.sh    # zip for Upload plugin (plugin root only)
 └── README.md
 ```
 
@@ -53,8 +50,8 @@ chmod +x scripts/package-plugin.sh
 ```
 
 Upload `dist/payhelm-chatgpt-plugin.zip` via **+ Create** → **Upload plugin**.
-The zip must unpack with `.codex-plugin/`, `.mcp.json`, and `skills/` at the
-top level (the script does that).
+The zip unpacks `plugins/payhelm` contents so `.codex-plugin/`, `.mcp.json`,
+and `skills/` are at the zip top level.
 
 ### C. ChatGPT Apps directory (MCP Apps portal)
 

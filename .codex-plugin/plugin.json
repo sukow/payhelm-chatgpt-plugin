@@ -1,0 +1,44 @@
+{
+  "name": "payhelm",
+  "version": "0.1.0",
+  "description": "PayHelm's AI business analyst for ecommerce merchants. Connects ChatGPT to orders, revenue, ads, email marketing, shipping, inventory, and web traffic across Shopify, Amazon, Google Ads, Meta, Klaviyo, and more.",
+  "author": {
+    "name": "Sukow",
+    "email": "success@payhelm.com",
+    "url": "https://payhelm.com"
+  },
+  "homepage": "https://payhelm.com",
+  "repository": "https://github.com/sukow/payhelm-chatgpt-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ecommerce",
+    "analytics",
+    "shopify",
+    "google-ads",
+    "email-marketing",
+    "shipping",
+    "reporting",
+    "chatgpt",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "PayHelm",
+    "shortDescription": "AI analyst for ecommerce",
+    "longDescription": "PayHelm connects ChatGPT to your ecommerce business data and marketing tools. Ask about orders, revenue, products, ads, email, shipping, inventory, and web traffic across Shopify, Amazon, Google Ads, Meta, Klaviyo, and more. Authenticate with OAuth — no API keys to paste.",
+    "developerName": "Sukow",
+    "category": "Shopping",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://payhelm.com",
+    "privacyPolicyURL": "https://payhelm.com/privacy",
+    "termsOfServiceURL": "https://payhelm.com/terms",
+    "defaultPrompt": [
+      "What were my total sales and order count last week?",
+      "What platforms are connected to my PayHelm account?",
+      "Show me my top products by revenue for the last 30 days.",
+      "How did sales trend day by day this month?"
+    ],
+    "brandColor": "#0B5FFF"
+  }
+}

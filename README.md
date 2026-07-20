@@ -1,85 +1,90 @@
-# PayHelm ChatGPT plugin
+# PayHelm plugin for ChatGPT
 
-Submission package for listing PayHelm in ChatGPT's plugin / Apps directory.
+PayHelm's AI business analyst for ecommerce merchants. This plugin connects
+ChatGPT to the hosted PayHelm MCP server (`https://mcp.payhelm.com/mcp`),
+giving ChatGPT access to your orders, revenue, advertising, email marketing,
+shipping, inventory, and web-traffic data across the platforms you've connected
+to PayHelm.
 
-**This is not the same as the Claude plugin.** ChatGPT does **not** require a
-public GitHub repo with `.claude-plugin/plugin.json`. OpenAI reviews a live
-MCP endpoint through the [plugin submission portal](https://developers.openai.com/apps-sdk/deploy/submission).
+## Repository layout
 
-## How ChatGPT differs from Claude
-
-| | Claude | ChatGPT |
-|---|---|---|
-| What you submit | Public GitHub plugin repo (or zip) | Live MCP URL + portal form |
-| Public source required? | Yes | No |
-| Runtime | Points at `mcp.payhelm.com` | Same — `https://mcp.payhelm.com/mcp` |
-| Auth | OAuth | OAuth (demo account required for review) |
-| Extra artifacts | `plugin.json`, skills | `chatgpt-app-submission.json`, screenshots, test prompts |
-
-The MCP server itself is still `payhelm-mcp` at `https://mcp.payhelm.com`.
-This folder only holds submission metadata and docs.
-
-## MCP endpoint
-
-Use the streamable HTTP endpoint (preferred for ChatGPT Apps):
-
-```text
-https://mcp.payhelm.com/mcp
+```
+payhelm-chatgpt-plugin/
+├── .codex-plugin/
+│   └── plugin.json              # Codex / ChatGPT plugin manifest (required)
+├── .mcp.json                    # remote MCP connector (streamable HTTP)
+├── skills/
+│   └── getting-started/
+│       └── SKILL.md             # setup / onboarding skill
+├── chatgpt-app-submission.json  # Apps portal import (justifications + tests)
+├── SUBMISSION.md                # checklist for directory / Apps review
+├── scripts/
+│   └── package-plugin.sh        # optional zip for Upload plugin
+└── README.md
 ```
 
-SSE (`/sse`) also works for some clients, but OpenAI's Apps docs emphasize
-`/mcp`.
+This repo is a **thin wrapper** for ChatGPT / Codex plugin surfaces. The MCP
+server and business logic run at `https://mcp.payhelm.com`.
 
-## What's in this repo
+## Publish / install options
 
-- `chatgpt-app-submission.json` — import file for the OpenAI submission form
-  (app info, tool annotation justifications, test cases)
-- `README.md` — this file
+### A. Import from GitHub (recommended)
 
-## Prerequisites before submitting
+1. Open ChatGPT **Plugins** → **+ Create** → **Import from GitHub**.
+2. Use `https://github.com/sukow/payhelm-chatgpt-plugin` (public).
+3. Complete listing fields if prompted, then install/enable the plugin.
+4. Connect the `payhelm` MCP connector via OAuth when asked.
 
-1. **OpenAI org verification** — verify the business (Sukow / PayHelm) in the
-   [Platform Dashboard](https://platform.openai.com/).
-2. **Permissions** — Owner or `api.apps.write` on the OpenAI org.
-3. **Domain challenge** — `payhelm-mcp` already serves
-   `/.well-known/openai-apps-challenge` when `OPENAI_APPS_CHALLENGE_TOKEN` is set.
-4. **Demo account** — fully populated PayHelm login (email + password, **no MFA**)
-   for reviewers.
-5. **Privacy policy** — `https://payhelm.com/privacy`
-6. **Support contact** — `success@payhelm.com`
+### B. Upload plugin zip
 
-## Local / pre-review testing (Developer Mode)
+```bash
+chmod +x scripts/package-plugin.sh
+./scripts/package-plugin.sh
+```
 
-1. In ChatGPT, enable **Developer mode**.
-2. Open [chatgpt.com/plugins](https://chatgpt.com/plugins) → create a
-   developer-mode app.
-3. Set MCP server URL to `https://mcp.payhelm.com/mcp`.
-4. Complete OAuth with a real PayHelm account (prefer email/password).
-5. Run the prompts in `chatgpt-app-submission.json` → `test_cases`.
+Upload `dist/payhelm-chatgpt-plugin.zip` via **+ Create** → **Upload plugin**.
+The zip must unpack with `.codex-plugin/`, `.mcp.json`, and `skills/` at the
+top level (the script does that).
 
-Docs: [Connect from ChatGPT](https://developers.openai.com/apps-sdk/deploy/connect-chatgpt).
+### C. ChatGPT Apps directory (MCP Apps portal)
 
-## Submit for review
+If you are submitting through [platform.openai.com / Apps](https://platform.openai.com/):
 
-1. Open the OpenAI **plugin submission portal**.
-2. Create a plugin draft that contains an app.
-3. Enter MCP URL `https://mcp.payhelm.com/mcp` and OAuth details if prompted.
-4. Click **Scan Tools** (imports tools/titles/annotations from the live server).
-5. Optionally upload / import `chatgpt-app-submission.json` to fill app info,
-   justifications, and test cases.
-6. Add logo, screenshots, privacy policy URL, company URL, demo credentials.
-7. Submit for review.
+1. Create a draft with MCP URL `https://mcp.payhelm.com/mcp`.
+2. **Scan Tools**, then upload `chatgpt-app-submission.json` to fill
+   justifications and test cases.
+3. See `SUBMISSION.md` for the full checklist.
 
-After approval, **Publish** from the portal before it appears in the directory.
+That flow is separate from GitHub Import, but this repo holds both packages.
 
-## Regenerating tool justifications
+## What's included
 
-If tools change in `payhelm-mcp`, regenerate the `tools` section of
-`chatgpt-app-submission.json` from live annotations (titles +
-`readOnlyHint` / `destructiveHint` / `openWorldHint` on each `@mcp.tool`).
+- **MCP connector** (`payhelm`) — remote OAuth MCP at
+  `https://mcp.payhelm.com/mcp`.
+- **`getting-started` skill** — connection walkthrough and capability overview.
+- **Submission JSON** — annotation justifications + positive/negative tests for
+  the Apps review form.
+
+## Requirements
+
+- A PayHelm account (`https://payhelm.com`) with at least one store or
+  integration connected.
+- Auth is **OAuth 2.0** — no API keys to paste.
+
+## Supported platforms
+
+Shopify, Amazon, BigCommerce, WooCommerce, Wix, eBay, Etsy, Walmart, PayPal,
+Google Ads, Facebook/Meta Ads, Amazon Ads, TikTok Ads, Google Analytics 4,
+Google Tag Manager, Google Merchant Center, Klaviyo, Mailchimp, Shippo,
+Shipsurance, ChannelAdvisor, Feedonomics, and more.
 
 ## Support
 
-- Help: https://payhelm.com/help
+- Help center: https://payhelm.com/help
 - Email: success@payhelm.com
-- Privacy: https://payhelm.com/privacy
+
+## Privacy
+
+PayHelm accesses only the data in accounts you explicitly connect, and only
+after you complete the OAuth consent flow. See
+https://payhelm.com/privacy for details.

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "payhelm": {
+      "type": "http",
+      "url": "https://mcp.payhelm.com/mcp"
+    }
+  }
+}
